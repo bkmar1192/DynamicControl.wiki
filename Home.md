@@ -1,0 +1,1 @@
+The Dynamic Control plugin provides a means to create more dynamic buttons and images on control pages.  You define a device that has image properties and you can adjust those properties by calling certain actions.  These images can then be used as refreshing images on control pages (The images are currently only squares - future version may allow other shapes).
